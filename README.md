@@ -8,6 +8,7 @@
 
 - [Google规则集](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/rule/Google.list)
 - [Gemini规则](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/rule/Gemini.list)
+- [AppStore](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/rule/AppStore.list)
 
 # 模块
 
